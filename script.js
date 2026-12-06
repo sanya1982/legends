@@ -27,6 +27,9 @@ document.addEventListener('DOMContentLoaded', () => {
 	legendsItem.forEach((item, i) => {
 		console.log(item, i);
 		item.addEventListener('click', () => {
+			if (i == 4) {
+				return;
+			}
 			console.log(item);
 			video.src = videoDb[i];
 			first.textContent = firstDisclaimer[i];
